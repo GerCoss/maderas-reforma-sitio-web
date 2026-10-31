@@ -1,14 +1,15 @@
 # Maderas Reforma — sitio web
 
-Primera versión comercial: página estática en español de México, sin dependencias, sin compilación y sin JavaScript de interacción. Diseño original en tonos nogal, arena y verde, con el logotipo proporcionado por el propietario. Repositorio privado; el despliegue público es independiente de la privacidad del código.
+Sitio comercial: página estática en español de México, sin dependencias, sin compilación y sin JavaScript de interacción. Diseño original en tonos nogal, arena y verde, con el logotipo proporcionado por el propietario. Repositorio privado; el despliegue público es independiente de la privacidad del código.
 
 ## Contenido y funciones
 
-- Presentación de madera para carpintería, renta de cimbra y molduras.
+- Catálogo confirmado por el propietario: únicamente tablas de pino; hojas de MDF melamina, MDF natural, triplay meranti y triplay cimbra.
+- Cimbra con tabla, tarima o triplay. Servicio de escuadradora: cortes limpios orientados a evitar despostillado, precisión milimétrica y ahorro de tiempo.
 - Guía de tres pasos para consultar una renta, sin inventar tarifas, garantías, requisitos o plazos.
 - Botones de WhatsApp con mensaje inicial editable, llamada, dirección y enlace de indicaciones en Google Maps.
 - Preguntas frecuentes, navegación por secciones y diseño adaptable a móviles.
-- Ilustraciones decorativas de madera hechas con CSS; no son fotografías de inventario. No se reutilizan fotos de clientes de Maps.
+- Fotografías de stock locales en portada, catálogo y cortes, identificadas como ilustrativas; no representan inventario, personal ni maquinaria propios.
 - Logo original `logo-maderas-reforma.jpg`, entregado por el propietario; se conserva sin alterar.
 
 ## Datos incorporados y fuentes
@@ -24,7 +25,7 @@ Verificados el 31 de octubre de 2026 en la ficha de Google Maps **Maderas Reform
 
 **WhatsApp confirmado directamente por el propietario:** +52 55 7867 3991. Se utiliza `https://wa.me/525578673991` con mensaje inicial y como canal principal de cotización. Los enlaces abren WhatsApp; no envían mensajes automáticamente ni almacenan datos en este sitio. El teléfono fijo de Maps se conserva para llamadas.
 
-**Pendiente del propietario:** confirmar horarios (los directorios difieren), catálogo preciso, cortes, condiciones de renta y entrega. El sitio invita a consultarlos en vez de prometerlos. No publica reseñas, puntuaciones ni existencias.
+**Pendiente del propietario:** confirmar horarios (los directorios difieren), medidas/espesores disponibles, condiciones de renta y entrega. El sitio invita a consultarlos en vez de prometerlos. No publica existencias en tiempo real.
 
 Referencia de estructura: https://maderasytablerosnortemex.com/renta-de-cimbra/ . No se copian textos, fotos, teléfonos, precios o condiciones del negocio de referencia.
 
@@ -34,7 +35,7 @@ Referencia de estructura: https://maderasytablerosnortemex.com/renta-de-cimbra/ 
 - Título y descripción locales, canonical, Open Graph y metadatos de imagen.
 - JSON-LD `HardwareStore` con nombre, teléfono, dirección y coordenadas coherentes con el contenido visible.
 - `robots.txt` permite rastreo e indica `sitemap.xml`; sitemap con la página canónica.
-- Logo con dimensiones explícitas, CSS local, sin fuentes remotas, librerías, rastreadores ni animaciones pesadas.
+- Logo con dimensiones explícitas, CSS local, sin fuentes remotas, librerías ni animaciones pesadas; el mapa embebido carga contenido de Google.
 - Enlaces descriptivos, acceso al contenido por teclado, foco visible, FAQ nativo con `details` y respeto por movimiento reducido.
 
 URL configurada: **https://maderas-reforma-sitio-web.vercel.app/**, tomada del enlace About del repositorio. Antes de indexar, comprobar que el despliegue de producción sea público y devuelva HTTP 200.
@@ -52,3 +53,27 @@ Abrir `index.html` o servir esta carpeta: `python3 -m http.server 8000`. No requ
 Archivos: `index.html`, `styles.css`, `logo-maderas-reforma.jpg`, `robots.txt`, `sitemap.xml`, `README.md`.
 
 Comprobaciones de esta versión: sintaxis JSON-LD y XML; existencia de recursos locales y destinos de anclas; un único H1; metadatos y datos de contacto. La validación de indexación real se hace después de publicar en Search Console.
+
+
+## Actualización: catálogo, escuadradora, mapa y reseñas
+
+Datos de productos y servicio proporcionados directamente por el propietario el 31/10/2026. Se reemplaza el bloque genérico de molduras por el catálogo específico de hojas. La redacción de escuadradora destaca acabados limpios y evita una garantía absoluta de cero despostillado para cualquier material.
+
+Mapa obtenido mediante Compartir → Incorporar un mapa en la ficha exacta de Google Maps. Incluye título accesible, carga diferida y enlace alternativo para indicaciones. El mapa transmite solicitudes a Google al cargarse.
+
+Calificación verificada en Google Maps el 31/10/2026: **4.7/5, 107 opiniones**. Selección de tres reseñas de 5 estrellas: Eduardo Galicia, Ux y Jonathan Ramírez; se muestran únicamente fragmentos breves, atribuidos, con fecha de consulta y enlace a la ficha para consultar todas las opiniones. La cifra es una instantánea manual, no una conexión en tiempo real; revisar periódicamente. No se añade `AggregateRating` ni `Review` al JSON-LD del negocio para evitar marcado de reseñas autorreferenciales.
+
+### Fotografías y licencias
+
+Archivos descargados y alojados en el propio repositorio, con tamaño de descarga limitado. No se usan URLs aleatorias ni enlaces remotos de imágenes en producción.
+
+| Archivo | Fuente | Uso |
+| --- | --- | --- |
+| tablas-stock.jpg | https://www.pexels.com/photo/close-up-shot-of-stack-of-wooden-planks-8817831/ | Portada y tablas de pino; imagen ilustrativa de tablas |
+| hojas-stock.jpg | LUCIA LU — https://unsplash.com/photos/a-stack-of-wooden-boards-in-a-warehouse-BimFx6m5XqU | Catálogo de hojas; imagen ilustrativa de tableros |
+| cimbra-stock.jpg | Ron Lach — https://www.pexels.com/photo/wood-planks-beside-the-circular-saw-8832016/ | Materiales de madera en obra; imagen ilustrativa |
+| cortes-stock.jpg | Mario Spencer — https://www.pexels.com/photo/carpenter-processing-wood-with-a-table-saw-28518830/ | Proceso de corte ilustrativo, no foto de nuestra escuadradora |
+
+Licencias: https://www.pexels.com/license/ y https://unsplash.com/license . Los fotógrafos y personas de stock no respaldan este negocio. Se preserva el logo original.
+
+Validación de la actualización: archivos fotográficos decodificables; enlaces internos, imágenes y WhatsApp existentes; JSON-LD válido; mapa con ubicación exacta; catálogo y reseñas coherentes con sus fuentes. No se envían mensajes de prueba a clientes.

@@ -38,9 +38,7 @@ Referencia de estructura: https://maderasytablerosnortemex.com/renta-de-cimbra/ 
 - Logo con dimensiones explícitas, CSS local, sin fuentes remotas, librerías ni animaciones pesadas; el mapa embebido carga contenido de Google.
 - Enlaces descriptivos, acceso al contenido por teclado, foco visible, FAQ nativo con `details` y respeto por movimiento reducido.
 
-URL configurada: **https://maderas-reforma-sitio-web.vercel.app/**, tomada del enlace About del repositorio. Antes de indexar, comprobar que el despliegue de producción sea público y devuelva HTTP 200.
-
-Al comprar un dominio, sustituir la URL de Vercel en `index.html` (canonical, Open Graph, JSON-LD), `robots.txt` y `sitemap.xml`; configurar el dominio en Vercel y redirección permanente desde el anterior. No usar dos dominios canónicos simultáneos.
+URL canónica de producción: **https://www.maderasreforma.com.mx/**, confirmada por el propietario y comprobada mediante respuesta HTTP 200. Canonical, Open Graph, JSON-LD, robots y sitemap utilizan este dominio. Mantener un único dominio canónico y configurar las redirecciones en Vercel.
 
 Después del despliegue: verificar propiedad en Google Search Console, enviar sitemap, inspeccionar URL y solicitar indexación; vincular el sitio desde Google Business Profile y mantener dirección/teléfono/horarios consistentes. Validar datos estructurados con Rich Results Test y medir rendimiento con PageSpeed Insights. No se afirma haber hecho estas operaciones: requieren acceso a esas cuentas.
 
@@ -77,3 +75,23 @@ Archivos descargados y alojados en el propio repositorio, con tamaño de descarg
 Licencias: https://www.pexels.com/license/ y https://unsplash.com/license . Los fotógrafos y personas de stock no respaldan este negocio. Se preserva el logo original.
 
 Validación de la actualización: archivos fotográficos decodificables; enlaces internos, imágenes y WhatsApp existentes; JSON-LD válido; mapa con ubicación exacta; catálogo y reseñas coherentes con sus fuentes. No se envían mensajes de prueba a clientes.
+
+
+## Proceso de cotización de cimbra
+
+Flujo confirmado por el propietario: solicitar **m² aproximados**, **altura del puntal**, **croquis de lo que se quiere cimbrar** y **material solicitado (tabla, tarima o triplay)**. Con esos cuatro datos se prepara la cotización y se revisa la disponibilidad. Se refleja en la sección de cimbra, los tres pasos y las preguntas frecuentes.
+
+El botón de cimbra abre WhatsApp con una plantilla editable para completar los datos. El cliente adjunta el croquis manualmente en WhatsApp; el sitio no adjunta archivos ni envía mensajes automáticamente. Se sustituye la indicación anterior de llegar con una lista de cantidades por este proceso real del negocio.
+
+
+## SEO y verificación de Search Console — 31/10/2026
+
+Se aplicó la fase actual del plan SEO entregado por el propietario: dominio canónico `https://www.maderasreforma.com.mx/` en canonical, Open Graph, JSON-LD, robots y sitemap; lastmod real; títulos y encabezados de maderería local; catálogo ampliado; WhatsApp específico por producto; footer con contacto; limpieza de CSS de ilustraciones retiradas.
+
+Se incorpora grafo HardwareStore con catálogo y FAQPage. Las cinco preguntas y respuestas coinciden con el HTML visible. No se promete un resultado enriquecido de FAQ ni posicionamiento. No se añaden precios ni reseñas autorreferenciales al schema. Los alt describen la imagen real y no afirman que las fotos sean del inventario del negocio; permanecen los avisos de stock.
+
+El proceso de cimbra confirmado en el chat prevalece sobre el texto anterior del plan: m² aproximados, altura del puntal, croquis y material solicitado. Se refleja en pasos, FAQ visible, JSON-LD y plantilla de WhatsApp. No se publican medidas, espesores, disponibilidad ni tarifas no confirmados, ni una garantía absoluta de cero despostillado. La fase 2 multipágina queda como propuesta futura, tal como establece el documento.
+
+Archivo de verificación: `googled90efbc206648840.html`, copiado literalmente del archivo proporcionado (sin el sufijo de descarga “(1)”). URL esperada: https://www.maderasreforma.com.mx/googled90efbc206648840.html . Mantenerlo después de verificar. El archivo prueba propiedad, no solicita indexación por sí solo: completar “Verificar” en Search Console, enviar https://www.maderasreforma.com.mx/sitemap.xml e inspeccionar la página principal.
+
+El cambio de canonical no configura redirecciones: comprobar dominio preferido y redirecciones en Vercel. Las acciones de ICANN, Google Business Profile y Search Console requieren sus respectivas cuentas; no se declaran completadas desde este repositorio.

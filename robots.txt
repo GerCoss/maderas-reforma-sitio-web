@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://maderas-reforma-sitio-web.vercel.app/sitemap.xml
+Sitemap: https://www.maderasreforma.com.mx/sitemap.xml

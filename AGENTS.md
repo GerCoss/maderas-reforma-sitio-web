@@ -40,6 +40,34 @@ Mantén nombre, domicilio, teléfonos y horarios confirmados consistentes en el 
 - El registro comercial comienza cuando el negocio recibe una solicitud. Después puede registrar cotización y venta o renta. Un toque en un enlace solo acredita intención de contacto. Evita enviar nombres de clientes, teléfonos, croquis o conversaciones a PostHog.
 - En Search Console prioriza indexación de las tres URL canónicas, clics, impresiones, CTR y posición media por consulta y página. Compara periodos equivalentes.
 
+## Flujo local para Hermes y OpenCode
+
+Desde un árbol de trabajo limpio, inicia cada tarea con `git fetch origin` y `git switch -c <rama-nueva> origin/main`. Sustituye el marcador por un nombre descriptivo. Revisa el diff y crea el commit en esa rama. Súbela con `git push -u origin HEAD` y abre un pull request hacia `main`. Nunca hagas push directo a `main`. Espera confirmación expresa del responsable para integrar el PR y, por separado, para publicar cualquier cambio en Google Maps. Presenta antes el texto o los campos exactos de la edición pública.
+
+### Fuentes y acceso local
+
+| Fuente | Conector previsto | Comprobación de acceso de solo lectura |
+| --- | --- | --- |
+| GitHub | MCP de GitHub | Leer este archivo en la rama solicitada del repositorio privado. |
+| Google Search Console | MCP con acceso a Search Console | Listar la propiedad de maderasreforma.com.mx y consultar clics e impresiones de un periodo cerrado. |
+| PostHog | MCP de PostHog | Consultar eventos existentes del proyecto 710940 y sus propiedades. |
+| Maps | MCP con acceso al Perfil de Negocio de Google | Leer la ficha administrada y contrastar dirección y teléfono. Una búsqueda pública solo comprueba lo que ve el cliente. |
+
+La instalación, alias y permisos de estos conectores en Hermes y en OpenCode están [PENDIENTE DE CONFIRMAR] para cada agente. Registra agente, alias, fuente, alcance y fecha tras una lectura exitosa. Si falta acceso, usa una exportación fechada del responsable e identifica su procedencia. Guarda las credenciales en el entorno local, fuera de Git.
+
+### Build y prueba local
+
+El sitio se sirve directamente desde la raíz, sin compilación. Inicia `python3 -m http.server 8000` desde el repositorio. En otra terminal ejecuta:
+
+```sh
+for ruta in / /cortes-de-melamina-y-mdf.html /renta-de-cimbra-en-iztapalapa.html /sitemap.xml /robots.txt; do
+  curl -fsS -o /dev/null "http://localhost:8000$ruta" || exit 1
+done
+git diff --check
+```
+
+En cada página comprueba que WhatsApp abre el destinatario y el texto correctos, llamada abre el marcador con el fijo y las indicaciones llevan al negocio. En cimbra contrasta el mensaje con el aprobado arriba. Antes de integrar cambios de SEO o medición, aplica también las comprobaciones siguientes.
+
 ## Antes de publicar
 
 1. Confirma con el negocio cualquier cambio de identidad, NAP, cobertura, precios, horarios, garantías o condiciones de renta. Mantén privado el repositorio. Conserva fuera del sitio la documentación interna, las credenciales y los registros de clientes.

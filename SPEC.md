@@ -18,6 +18,16 @@ Base de esta migración: conversación de Maderas Reforma e historial de main ha
 - **Conversión.** La prueba acredita que llegan eventos. La tasa de abandono por servicio y el porcentaje de clics que generan solicitudes reales están [PENDIENTE DE CONFIRMAR]. Abrir WhatsApp, el marcador o Maps no confirma mensaje, conversación ni visita física.
 - **Ficha local.** Sigue pendiente conciliar la descripción pública con el posicionamiento actual y confirmar horarios. El motivo específico del rechazo de la descripción está [PENDIENTE DE CONFIRMAR].
 
+## Objetivos y línea base
+
+| Objetivo | Indicador y fuente | Línea base | Periodo medido | Última revisión de datos |
+| --- | --- | --- | --- | --- |
+| Atraer búsquedas locales relevantes | Clics e impresiones orgánicos en Search Console por página y consulta local. Usar CTR y posición para interpretar cambios. | [PENDIENTE DE CONFIRMAR] | [PENDIENTE DE CONFIRMAR] | [PENDIENTE DE CONFIRMAR] |
+| Convertir visitas en intención de contacto | En PostHog, porcentaje de sesiones con visita al servicio y al menos un contacto_clic posterior del mismo servicio en esa sesión. Desglosar por canal y excluir pruebas. | [PENDIENTE DE CONFIRMAR] | [PENDIENTE DE CONFIRMAR] | [PENDIENTE DE CONFIRMAR] |
+| Convertir solicitudes en ventas o rentas | En el registro del negocio, contar folios recibidos, cotizados y cerrados por servicio y origen. Para la tasa de cierre, seguir los folios recibidos en el periodo y anotar la fecha de corte. | [PENDIENTE DE CONFIRMAR] | [PENDIENTE DE CONFIRMAR] | [PENDIENTE DE CONFIRMAR] |
+
+Para la primera medición compara 28 días completos con los 28 anteriores y anota las fechas exactas. En PostHog verifica cómo se identifican las sesiones antes de calcular la tasa. Cuenta una sola conversión por sesión y servicio aunque haya varios clics. Conserva por separado el recuento de clics por canal. Fija metas numéricas con el responsable después de registrar la línea base. Actualiza esta tabla al revisar resultados.
+
 ## Backlog
 
 ### Sitio web (GitHub)

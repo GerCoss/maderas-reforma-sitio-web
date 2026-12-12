@@ -42,7 +42,7 @@ Mantén nombre, domicilio, teléfonos y horarios confirmados consistentes en el 
 
 ## Flujo local para Hermes y OpenCode
 
-Desde un árbol de trabajo limpio, inicia cada tarea con `git fetch origin` y `git switch -c <rama-nueva> origin/main`. Sustituye el marcador por un nombre descriptivo. Revisa el diff y crea el commit en esa rama. Súbela con `git push -u origin HEAD` y abre un pull request hacia `main`. Nunca hagas push directo a `main`. Espera confirmación expresa del responsable para integrar el PR y, por separado, para publicar cualquier cambio en Google Maps. Presenta antes el texto o los campos exactos de la edición pública.
+Trabaja directamente en `main` para los cambios solicitados en este repositorio. Con un árbol de trabajo limpio, ejecuta `git switch main` y `git pull --ff-only origin main`. Revisa el diff, aplica las comprobaciones pertinentes, crea el commit y súbelo con `git push origin main`. Si el remoto avanza, incorpora sus cambios antes de reintentar el push. Las ramas y los pull requests son opcionales. Para publicar en Google Maps, presenta primero el texto o los campos exactos y espera la confirmación expresa del responsable.
 
 ### Fuentes y acceso local
 

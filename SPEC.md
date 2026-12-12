@@ -1,0 +1,41 @@
+# Estado del sitio y pendientes
+
+Base de esta migración: conversación de Maderas Reforma e historial de main hasta el commit 795ad75. Las cifras históricas sirven como referencia, sin atribuirles vigencia actual.
+
+## Cambios realizados y alcance
+
+| Área | Evidencia y estado |
+| --- | --- |
+| GitHub y sitio | El commit 5dd0ad6 incorporó las páginas de cimbra y cortes, sus enlaces y entradas de sitemap, cuatro fotografías reales y el título local simplificado. Retiró tres marcas Product que correspondían a categorías. El commit 795ad75 actualizó la presentación de la trayectoria desde 1979 y los encabezados de servicios. |
+| Google Maps | Se incorporaron al sitio el mapa, las indicaciones y reseñas. La ficha mostraba 4.7/5 con 107 opiniones el 31/10/2026 y después se documentaron 113 con la misma nota. El negocio reportó que responde opiniones. Google mostró la descripción propuesta «Sin aprobación» y desactivó la opción de publicación. Texto público y vigencia de la restricción [PENDIENTE DE CONFIRMAR]. |
+| PostHog | El commit a49ce5e incorporó visitas y clics por canal, servicio y página. En la prueba de cimbra se observaron tres contactos de prueba, uno por canal, con servicio cimbra. El alta de solicitudes comerciales reales queda [PENDIENTE DE CONFIRMAR]. |
+| Search Console | Se incorporó el archivo de verificación HTML, se preparó la verificación de dominio por TXT y se documentó el aviso «Página con redirección» para HTTP y HTTPS sin www. El sitemap incluye tres URL canónicas. Estado de envío, procesamiento e indexación de cada destino [PENDIENTE DE CONFIRMAR]. |
+
+## Diagnóstico
+
+- **Rastreo.** Se observó una redirección 308 del dominio sin www al dominio con www y respuesta 200 del destino. La exclusión del origen es esperable. El estado de la URL final se comprueba en Inspección de URLs.
+- **Rendimiento orgánico.** No hay una exportación por periodo que permita establecer un CTR bajo. Clics, impresiones, CTR y posición de referencia [PENDIENTE DE CONFIRMAR].
+- **Conversión.** La prueba acredita que llegan eventos. La tasa de abandono por servicio y el porcentaje de clics que generan solicitudes reales están [PENDIENTE DE CONFIRMAR]. Abrir WhatsApp, el marcador o Maps no confirma mensaje, conversación ni visita física.
+- **Ficha local.** Sigue pendiente conciliar la descripción pública con el posicionamiento actual y confirmar horarios. El motivo específico del rechazo de la descripción está [PENDIENTE DE CONFIRMAR].
+
+## Backlog
+
+### Sitio web (GitHub)
+
+1. **Alta.** Comprobar en producción inicio, cortes y cimbra: respuesta 200, canonical propio, enlace desde inicio y entrada en sitemap. Verificar que la presentación pública omita referencias familiares también en metadatos y datos estructurados.
+2. **Media.** Actualizar las secciones históricas del README que aún describen una sola página, imágenes de stock como protagonistas y el mensaje largo de WhatsApp. Mantener las atribuciones de fotos que sigan en uso.
+3. **Baja.** Revisar periódicamente fotos y reseñas destacadas. Anotar fecha y fuente al actualizar cifras.
+
+### Google Maps (Google Business Profile)
+
+1. **Alta.** Revisar el aviso con la cuenta administradora y comprobar qué descripción ve el público. Si la restricción continúa, seguir la vía de revisión indicada por Google. Registrar el resultado.
+2. **Media.** Verificar nombre oficial, dirección, teléfono, horario habitual y enlace canónico. Cuando la edición esté disponible, usar una descripción factual. Borrador: «Maderas Reforma es una maderería en Iztapalapa que atiende desde 1979. Vendemos madera seca y tablas de pino de clase que puedes escoger en el patio. También manejamos hojas de MDF con melamina, MDF natural, triplay meranti y triplay para cimbra. Hacemos cortes a medida con escuadradora y rentamos cimbra con tabla, tarima o triplay».
+3. **Baja.** Revisar las fotos públicas del patio, la escuadradora y la cimbra. Mantener el QR legible y responder a las reseñas con detalles pertinentes.
+
+### Analítica y medición (PostHog y Search Console)
+
+1. **Alta.** Inspeccionar las tres URL canónicas en Search Console y registrar fecha, canónica elegida por Google, estado de indexación y estado del sitemap. Investigar cada discrepancia en la URL afectada.
+2. **Alta.** Exportar los últimos 28 días completos y los 28 anteriores por página y consulta. Registrar impresiones, clics, CTR y posición. Priorizar consultas locales con impresiones suficientes y relevancia para el servicio.
+3. **Alta.** Iniciar un registro interno mínimo de solicitudes recibidas: folio, fecha, servicio, canal, origen declarado y etapa (solicitud, cotización, venta o renta). Marcar origen desconocido cuando corresponda. Evitar duplicar una conversación y mantener los datos de clientes fuera de Git y PostHog.
+4. **Media.** Revisar el embudo visita → clic por página, servicio y canal. Probar los botones de las tres páginas, separar las pruebas y documentar el periodo y el denominador de cada tasa.
+5. **Baja.** Contrastar mensualmente las tendencias web con solicitudes, cotizaciones y cierres. Atribuir una solicitud al sitio únicamente cuando haya evidencia del origen.

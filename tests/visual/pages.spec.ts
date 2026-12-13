@@ -150,7 +150,7 @@ test.describe('Responsive', () => {
         await pw.goto(BASE_URL + p.path, { waitUntil: 'networkidle' });
         
         // Capturar screenshot para revisión manual
-        const testPath = getTestPath(page.name, viewport.name);
+        const testPath = getTestPath(p.name, viewport.name);
         await pw.screenshot({
           path: testPath,
           fullPage: false,

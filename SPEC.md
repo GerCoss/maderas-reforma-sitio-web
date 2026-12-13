@@ -57,3 +57,16 @@ Para la primera medición compara 28 días completos con los 28 anteriores y ano
 3. **Alta.** Iniciar un registro interno mínimo de solicitudes recibidas: folio, fecha, servicio, canal, origen declarado y etapa (solicitud, cotización, venta o renta). Marcar origen desconocido cuando corresponda. Evitar duplicar una conversación y mantener los datos de clientes fuera de Git y PostHog.
 4. **Media.** Revisar el embudo visita → clic por página, servicio y canal. Probar los botones de las tres páginas, separar las pruebas y documentar el periodo y el denominador de cada tasa.
 5. **Baja.** Contrastar mensualmente las tendencias web con solicitudes, cotizaciones y cierres. Atribuir una solicitud al sitio únicamente cuando haya evidencia del origen.
+
+### Infraestructura y despliegue
+
+| Elemento | Detalle |
+|----------|---------|
+| Hosting | Vercel, preset estático, sin framework |
+| Build | Ninguno (`buildCommand: null`) |
+| Directorio de salida | `.` (raíz del repositorio) |
+| Redirecciones | Passthrough a archivos estáticos |
+| `.vercelignore` | Ignora `tests/`, `package.json`, `package-lock.json`, `playwright.config.ts`, `.github/`, `test-results/`, `AGENTS.md`, `SPEC.md` |
+| `vercel.json` | Configuración explícita de sitio estático |
+
+El repositorio contiene archivos de pruebas visuales (Playwright) que no forman parte del sitio. Se ignoran en Vercel para mantener el deploy ligero. Los tests se ejecutan localmente o en GitHub Actions, no en el pipeline de despliegue.

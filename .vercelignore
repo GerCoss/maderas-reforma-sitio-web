@@ -1,2 +1,11 @@
+# Documentación interna
 AGENTS.md
 SPEC.md
+
+# Pruebas visuales (no necesarias en producción)
+tests/
+package.json
+package-lock.json
+playwright.config.ts
+.github/
+test-results/

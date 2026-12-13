@@ -90,17 +90,7 @@ El sitio incluye un flujo automatizado de pruebas visuales para comprobar que lo
 ```
 tests/visual/
 ├── pages.spec.ts          # Tests de Playwright
-├── screenshots/           # Baseline de screenshots (se commitan)
-│   ├── inicio-desktop.png
-│   ├── inicio-tablet.png
-│   ├── inicio-mobile.png
-│   ├── cortes-desktop.png
-│   ├── cortes-tablet.png
-│   ├── cortes-mobile.png
-│   ├── cimbra-desktop.png
-│   ├── cimbra-tablet.png
-│   └── cimbra-mobile.png
-└── screenshots/*-test.png # Capturas temporales (ignoradas)
+└── screenshots/           # Capturas temporales (ignoradas)
 ```
 
 ### Viewports
@@ -130,6 +120,8 @@ python3 -m http.server 8000
 npm test
 ```
 
+Los tests generan baseline automáticamente en la primera ejecución. Las capturas se guardan localmente en `tests/visual/screenshots/` y se comparan en ejecuciones posteriores.
+
 ### GitHub Actions
 
 El workflow `.github/workflows/visual.yml` se ejecuta automáticamente en:
@@ -144,15 +136,7 @@ El workflow:
 4. Compara screenshots con baseline
 5. Sube screenshots como artifacts (30 días de retención)
 
-### Actualizar baseline
-
-Si los cambios en el diseño son intencionales, actualizar el baseline:
-
-```bash
-npm run test:visual:update
-```
-
-Esto reemplaza los screenshots de baseline con las capturas actuales. Revisar manualmente que el diseño se vea correctamente antes de commit.
+Para validar visualmente los cambios, ejecutar los tests localmente y revisar las capturas generadas.
 
 ## Proceso de cotización de cimbra
 

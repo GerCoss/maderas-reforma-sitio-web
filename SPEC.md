@@ -42,7 +42,7 @@ Para la primera medición compara 28 días completos con los 28 anteriores y ano
 2. **Media.** Actualizar las secciones históricas del README que aún describen una sola página, imágenes de stock como protagonistas y el mensaje largo de WhatsApp. Mantener las atribuciones de fotos que sigan en uso.
 3. **Baja.** Revisar periódicamente fotos y reseñas destacadas. Anotar fecha y fuente al actualizar cifras.
 4. **Media.** Página de cortes: la sección de proceso con 5 pasos, las FAQs ampliadas (clases de pino, fracciones, corte externo) y el catálogo JSON-LD con 7 preguntas están implementados. Confirmar que el título actualizado «Cortes de melamina, MDF y triplay con escuadradora» es correcto.
-5. **Media.** Pruebas visuales con Playwright implementadas. Workflow en `.github/workflows/visual.yml` ejecuta tests en cada push a `main`. Captura baseline en `tests/visual/screenshots/` en 3 viewports: desktop (1440×900), tablet (768×1024), móvil (375×812). Compara con baseline y sube artifacts.
+5. **Media.** Pruebas visuales con Playwright implementadas. Workflow en `.github/workflows/visual.yml` ejecuta tests en cada push a `main`. Baseline local en `tests/visual/screenshots/` (no se commita). 3 viewports: desktop (1440×900), tablet (768×1024), móvil (375×812). Compara con baseline local y sube artifacts.
 
 ### Google Maps (Google Business Profile)
 

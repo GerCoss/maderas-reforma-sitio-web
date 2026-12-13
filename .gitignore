@@ -1,7 +1,21 @@
-# Capturas de Playwright
-playwright-mcp/
+# Dependencias
+node_modules/
+playwright/
+
+# Capturas de Playwright (solo test, no baseline)
+tests/visual/screenshots/*-test.png
+tests/visual/screenshots/*-test.jpg
+
+# Reportes
+playwright-report/
+
+# Capturas manuales
 desktop.png
 tablet.png
 mobile.png
 cortes-*.png
 cimbra-*.png
+*.png
+*.jpg
+*.jpeg
+*.webp

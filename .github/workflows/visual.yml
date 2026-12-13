@@ -1,0 +1,75 @@
+name: Pruebas Visuales
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - '**.css'
+      - '**.js'
+      - 'playwright.config.ts'
+      - 'tests/**'
+  pull_request:
+    branches: [main]
+    paths:
+      - '**.html'
+      - '**.css'
+      - '**.js'
+      - 'playwright.config.ts'
+      - 'tests/**'
+  workflow_dispatch:
+
+jobs:
+  visual-test:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Instalar Playwright browsers
+        run: npx playwright install --with-deps chromium
+
+      - name: Levantar servidor local
+        run: python3 -m http.server 8000 &
+        shell: bash
+
+      - name: Esperar servidor
+        run: |
+          for i in {1..30}; do
+            curl -s http://localhost:8000/ > /dev/null && break
+            sleep 1
+          done
+          curl -s http://localhost:8000/ > /dev/null || exit 1
+        shell: bash
+
+      - name: Ejecutar pruebas visuales
+        env:
+          BASE_URL: http://localhost:8000
+        run: |
+          npm test -- --reporter=list
+
+      - name: Subir screenshots como artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots-${{ github.run_number }}
+          path: tests/visual/screenshots/
+          retention-days: 30
+
+      - name: Subir report HTML
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report-${{ github.run_number }}
+          path: playwright-report/
+          retention-days: 30

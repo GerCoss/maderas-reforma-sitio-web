@@ -81,6 +81,79 @@ Licencias: https://www.pexels.com/license/ y https://unsplash.com/license . Los 
 Validación de la actualización: archivos fotográficos decodificables; enlaces internos, imágenes y WhatsApp existentes; JSON-LD válido; mapa con ubicación exacta; catálogo y reseñas coherentes con sus fuentes. No se envían mensajes de prueba a clientes.
 
 
+## Pruebas visuales con Playwright
+
+El sitio incluye un flujo automatizado de pruebas visuales para comprobar que los cambios en HTML, CSS o JS no rompan el diseño en distintos tamaños de pantalla.
+
+### Estructura
+
+```
+tests/visual/
+├── pages.spec.ts          # Tests de Playwright
+├── screenshots/           # Baseline de screenshots (se commitan)
+│   ├── inicio-desktop.png
+│   ├── inicio-tablet.png
+│   ├── inicio-mobile.png
+│   ├── cortes-desktop.png
+│   ├── cortes-tablet.png
+│   ├── cortes-mobile.png
+│   ├── cimbra-desktop.png
+│   ├── cimbra-tablet.png
+│   └── cimbra-mobile.png
+└── screenshots/*-test.png # Capturas temporales (ignoradas)
+```
+
+### Viewports
+
+| Nombre | Resolución | Uso |
+|--------|-----------|-----|
+| desktop | 1440×900 | Escritorio |
+| tablet | 768×1024 | Tablet vertical |
+| mobile | 375×812 | Móvil |
+
+### Páginas probadas
+
+- Inicio: `/`
+- Cortes: `/cortes-de-melamina-y-mdf.html`
+- Cimbra: `/renta-de-cimbra-en-iztapalapa.html`
+
+### Ejecución local
+
+```bash
+# Instalar dependencias
+npm install
+
+# Levantar servidor local
+python3 -m http.server 8000
+
+# Ejecutar tests
+npm test
+```
+
+### GitHub Actions
+
+El workflow `.github/workflows/visual.yml` se ejecuta automáticamente en:
+- Cada push a `main`
+- Cada PR que modifique archivos HTML, CSS, JS o tests
+- Ejecución manual (`workflow_dispatch`)
+
+El workflow:
+1. Instala dependencias y Playwright browsers
+2. Levanta un servidor local
+3. Ejecuta los tests de Playwright
+4. Compara screenshots con baseline
+5. Sube screenshots como artifacts (30 días de retención)
+
+### Actualizar baseline
+
+Si los cambios en el diseño son intencionales, actualizar el baseline:
+
+```bash
+npm run test:visual:update
+```
+
+Esto reemplaza los screenshots de baseline con las capturas actuales. Revisar manualmente que el diseño se vea correctamente antes de commit.
+
 ## Proceso de cotización de cimbra
 
 La renta incluye tabla, tarima y triplay. La tabla de renta se ofrece sin clase, en anchos de 15, 20, 25 y 30 cm y largos de 60 a 250 cm en incrementos de 10 cm. Se aceptan preferencias de tamaño. El croquis es la referencia para medidas, distribución y cantidades. Renta mínima de 20 días y entrega de un día para otro sujeta a disponibilidad, con fecha por confirmar.

@@ -11,6 +11,12 @@ Base de esta migración: conversación de Maderas Reforma e historial de main ha
 | PostHog | El commit a49ce5e incorporó visitas y clics por canal, servicio y página. En la prueba de cimbra se observaron tres contactos de prueba, uno por canal, con servicio cimbra. El alta de solicitudes comerciales reales queda [PENDIENTE DE CONFIRMAR]. |
 | Search Console | Se incorporó el archivo de verificación HTML, se preparó la verificación de dominio por TXT y se documentó el aviso «Página con redirección» para HTTP y HTTPS sin www. El sitemap incluye tres URL canónicas. Estado de envío, procesamiento e indexación de cada destino [PENDIENTE DE CONFIRMAR]. |
 
+## Solicitud de renta de cimbra
+
+La renta incluye tabla, tarima y triplay. La tabla de renta se ofrece sin clase, en anchos de 15, 20, 25 y 30 cm y largos de 60 a 250 cm en incrementos de 10 cm. Se aceptan preferencias de tamaño. El croquis es la referencia para medidas, distribución y cantidades. Renta mínima de 20 días y entrega de un día para otro sujeta a disponibilidad, con fecha por confirmar.
+
+Desde inicio se accede a `renta-de-cimbra-en-iztapalapa.html#cotizar`. El formulario requiere superficie aproximada, colonia o ubicación y material. Preferencias de tamaño, altura del puntal, fecha y duración son opcionales. Si se indica duración, debe ser entera y de al menos 20 días. WhatsApp abre un borrador editable y el cliente adjunta el croquis y envía el mensaje manualmente. El sitio no guarda los campos. Para esta acción PostHog recibe un solo `contacto_clic` con canal `whatsapp` y servicio `cimbra`, sin valores del formulario.
+
 ## Diagnóstico
 
 - **Rastreo.** Se observó una redirección 308 del dominio sin www al dominio con www y respuesta 200 del destino. La exclusión del origen es esperable. El estado de la URL final se comprueba en Inspección de URLs.

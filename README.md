@@ -1,6 +1,6 @@
 # Maderas Reforma — sitio web
 
-Sitio comercial: página estática en español de México, sin dependencias, sin compilación y sin JavaScript de interacción. Diseño original en tonos nogal, arena y verde, con el logotipo proporcionado por el propietario. Repositorio privado; el despliegue público es independiente de la privacidad del código.
+Sitio comercial: página estática en español de México, sin dependencias, sin compilación y con JavaScript local para cotizar y medir contactos. Diseño original en tonos nogal, arena y verde, con el logotipo proporcionado por el propietario. Repositorio privado; el despliegue público es independiente de la privacidad del código.
 
 ## Contenido y funciones
 
@@ -79,10 +79,9 @@ Validación de la actualización: archivos fotográficos decodificables; enlaces
 
 ## Proceso de cotización de cimbra
 
-Flujo confirmado por el propietario: solicitar **m² aproximados**, **altura del puntal**, **croquis de lo que se quiere cimbrar** y **material solicitado (tabla, tarima o triplay)**. Con esos cuatro datos se prepara la cotización y se revisa la disponibilidad. Se refleja en la sección de cimbra, los tres pasos y las preguntas frecuentes.
+La renta incluye tabla, tarima y triplay. La tabla de renta se ofrece sin clase, en anchos de 15, 20, 25 y 30 cm y largos de 60 a 250 cm en incrementos de 10 cm. Se aceptan preferencias de tamaño. El croquis es la referencia para medidas, distribución y cantidades. Renta mínima de 20 días y entrega de un día para otro sujeta a disponibilidad, con fecha por confirmar.
 
-El botón de cimbra abre WhatsApp con una plantilla editable para completar los datos. El cliente adjunta el croquis manualmente en WhatsApp; el sitio no adjunta archivos ni envía mensajes automáticamente. Se sustituye la indicación anterior de llegar con una lista de cantidades por este proceso real del negocio.
-
+Desde inicio se accede a `renta-de-cimbra-en-iztapalapa.html#cotizar`. El formulario requiere superficie aproximada, colonia o ubicación y material. Preferencias de tamaño, altura del puntal, fecha y duración son opcionales. Si se indica duración, debe ser entera y de al menos 20 días. WhatsApp abre un borrador editable y el cliente adjunta el croquis y envía el mensaje manualmente. El sitio no guarda los campos. Para esta acción PostHog recibe un solo `contacto_clic` con canal `whatsapp` y servicio `cimbra`, sin valores del formulario.
 
 ## SEO y verificación de Search Console — 31/10/2026
 
@@ -90,7 +89,7 @@ Se aplicó la fase actual del plan SEO entregado por el propietario: dominio can
 
 Se incorpora grafo HardwareStore con catálogo y FAQPage. Las cinco preguntas y respuestas coinciden con el HTML visible. No se promete un resultado enriquecido de FAQ ni posicionamiento. No se añaden precios ni reseñas autorreferenciales al schema. Los alt describen la imagen real y no afirman que las fotos sean del inventario del negocio; permanecen los avisos de stock.
 
-El proceso de cimbra confirmado en el chat prevalece sobre el texto anterior del plan: m² aproximados, altura del puntal, croquis y material solicitado. Se refleja en pasos, FAQ visible, JSON-LD y plantilla de WhatsApp. No se publican medidas, espesores, disponibilidad ni tarifas no confirmados, ni una garantía absoluta de cero despostillado. La fase 2 multipágina queda como propuesta futura, tal como establece el documento.
+En la versión inicial, el proceso de cimbra prevalecía sobre el texto anterior del plan: m² aproximados, altura del puntal, croquis y material solicitado. Se refleja en pasos, FAQ visible, JSON-LD y plantilla de WhatsApp. No se publican medidas, espesores, disponibilidad ni tarifas no confirmados, ni una garantía absoluta de cero despostillado. La fase 2 multipágina queda como propuesta futura, tal como establece el documento.
 
 Archivo de verificación: `googled90efbc206648840.html`, copiado literalmente del archivo proporcionado (sin el sufijo de descarga “(1)”). URL esperada: https://www.maderasreforma.com.mx/googled90efbc206648840.html . Mantenerlo después de verificar. El archivo prueba propiedad, no solicita indexación por sí solo: completar “Verificar” en Search Console, enviar https://www.maderasreforma.com.mx/sitemap.xml e inspeccionar la página principal.
 

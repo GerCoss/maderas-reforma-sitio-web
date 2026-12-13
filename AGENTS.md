@@ -22,10 +22,8 @@ La maderería atiende desde 1979. Destaca la atención personal, la madera seca 
 
 - En tablas se maneja únicamente pino. En hojas se vende MDF con melamina, MDF natural, triplay meranti y triplay para cimbra.
 - Los cortes de hojas con escuadradora ayudan a obtener piezas a medida, con precisión milimétrica y acabados limpios. Evita garantizar cero despostillado en cualquier material.
-- Para cotizar renta de cimbra y revisar disponibilidad se piden los m² aproximados, la altura del puntal, el croquis de lo que se quiere cimbrar y el material elegido entre tabla, tarima o triplay. Explica los cuatro datos en la página. Mantén breve el mensaje inicial de WhatsApp:
-
-  > Hola, quiero cotizar cimbra.  
-  > ¿Me pueden apoyar con la cotización y disponibilidad?
+- La renta incluye tabla, tarima y triplay. La tabla de renta se ofrece sin clase, en anchos de 15, 20, 25 y 30 cm y largos de 60 a 250 cm en incrementos de 10 cm. Se aceptan preferencias de tamaño. El croquis es la referencia para medidas, distribución y cantidades. Renta mínima de 20 días y entrega de un día para otro sujeta a disponibilidad, con fecha por confirmar.
+- Desde inicio se accede a `renta-de-cimbra-en-iztapalapa.html#cotizar`. El formulario requiere superficie aproximada, colonia o ubicación y material. Preferencias de tamaño, altura del puntal, fecha y duración son opcionales. Si se indica duración, debe ser entera y de al menos 20 días. WhatsApp abre un borrador editable y el cliente adjunta el croquis y envía el mensaje manualmente. El sitio no guarda los campos. Para esta acción PostHog recibe un solo `contacto_clic` con canal `whatsapp` y servicio `cimbra`, sin valores del formulario.
 
 ## Comunicación local
 
@@ -66,7 +64,7 @@ done
 git diff --check
 ```
 
-En cada página comprueba que WhatsApp abre el destinatario y el texto correctos, llamada abre el marcador con el fijo y las indicaciones llevan al negocio. En cimbra contrasta el mensaje con el aprobado arriba. Antes de integrar cambios de SEO o medición, aplica también las comprobaciones siguientes.
+En cada página comprueba que WhatsApp abre el destinatario y el texto correctos, llamada abre el marcador con el fijo y las indicaciones llevan al negocio. En cimbra contrasta el mensaje con los datos ingresados. Antes de integrar cambios de SEO o medición, aplica también las comprobaciones siguientes.
 
 ## Antes de publicar
 

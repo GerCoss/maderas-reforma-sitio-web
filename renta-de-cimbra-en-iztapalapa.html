@@ -28,6 +28,7 @@
   }
 }</script>
   <script src="/contactos.js" defer></script>
+  <script src="/cimbra.js" defer></script>
 </head>
 <body data-pagina="cimbra">
 
@@ -41,24 +42,55 @@
       <p class="eyebrow">MADERAS REFORMA · IZTAPALAPA · DESDE 1979</p>
       <h1>Renta de cimbra en Iztapalapa</h1>
       <p class="lead">Muéstranos tu croquis y cuéntanos qué parte de la obra vas a cimbrar. Revisamos contigo las medidas y si necesitas tabla, tarima o triplay para cotizar y confirmar qué material hay disponible.</p>
-      <div class="actions"><a data-contacto="whatsapp" data-servicio="cimbra" class="button" href="https://wa.me/525578673991?text=Hola%2C%20quiero%20cotizar%20cimbra.%0A%C2%BFMe%20pueden%20apoyar%20con%20la%20cotizaci%C3%B3n%20y%20disponibilidad%3F">Cotizar cimbra por WhatsApp ↗</a>
+      <div class="actions"><a class="button" href="#cotizar">Cotizar renta de cimbra ↓</a>
       <a class="textlink" href="#guia">Qué datos enviar ↓</a></div>
     </div>
     <div class="wood-art stock-hero"><img src="maderas-reforma-cimbra.webp" alt="Material de cimbra apilado en el patio de Maderas Reforma" width="768" height="1024" fetchpriority="high"></div>
   </section>
   <section class="section service-guide" id="guia">
-    <h2>Qué necesitamos para cotizar</h2>
+    <h2>Materiales y condiciones de renta</h2>
     <dl>
- <dt>Superficie aproximada en m²</dt><dd>Indica cuánto mide el área que quieres cimbrar. Si son varios espacios, anota las medidas de cada uno en el dibujo.</dd>
- <dt>Altura del puntal</dt><dd>Comparte la altura que requiere tu obra. Si cambia de un espacio a otro, señala dónde cambia.</dd>
- <dt>Croquis de la obra</dt><dd>Puedes enviarnos una foto de un dibujo a mano. Marca el contorno, los lados y sus medidas para que podamos relacionarlos con los metros cuadrados.</dd>
- <dt>Material solicitado</dt><dd>Indica si el responsable de tu obra requiere tabla, tarima o triplay. Si requiere materiales distintos, márcalos por zona en el croquis.</dd>
- </dl>
+      <dt>Tabla, tarima y triplay</dt>
+      <dd>La tabla de renta se maneja sin clasificación por clase. Hay anchos de 15, 20, 25 y 30 cm y largos de 60 a 250 cm, en incrementos de 10 cm.</dd>
+      <dt>Medidas y croquis</dt>
+      <dd>Puedes indicar los tamaños que prefieres. Tomamos el croquis como referencia para revisar medidas, distribución y cantidades. Sirve una foto de un dibujo a mano con las medidas de cada espacio.</dd>
+      <dt>Plazo y entrega</dt>
+      <dd>La renta mínima es de 20 días. La cimbra se entrega de un día para otro, sujeta a disponibilidad. Al cotizar te confirmamos si podemos atender la fecha que necesitas.</dd>
+    </dl>
   </section>
-  <section class="contact section" id="cotizar">
-    <h2>Cotiza la renta para tu obra</h2>
-    <p>Escríbenos por WhatsApp y adjunta el croquis en la conversación. Con esos datos revisamos qué material tenemos disponible para tu proyecto.</p>
-    <a data-contacto="whatsapp" data-servicio="cimbra" class="button light" href="https://wa.me/525578673991?text=Hola%2C%20quiero%20cotizar%20cimbra.%0A%C2%BFMe%20pueden%20apoyar%20con%20la%20cotizaci%C3%B3n%20y%20disponibilidad%3F">Cotizar cimbra por WhatsApp ↗</a>
+  <section class="contact section" id="cotizar" aria-labelledby="titulo-cotizar">
+    <h2 id="titulo-cotizar">Cotiza la renta para tu obra</h2>
+    <p>Indica la superficie, la ubicación y el material. Al continuar se abrirá WhatsApp con un borrador editable. Adjunta ahí tu croquis y envía el mensaje cuando esté listo.</p>
+    <form id="solicitud-cimbra" class="solicitud" autocomplete="off" hidden aria-labelledby="titulo-cotizar">
+      <label>Superficie aproximada (m²)
+        <input name="superficie" type="number" min="0.01" step="any" required>
+      </label>
+      <label>Colonia o ubicación de la obra
+        <input name="ubicacion" maxlength="200" required>
+      </label>
+      <label>Material
+        <select name="material" required>
+          <option value="">Elige el material</option>
+          <option>Tabla</option><option>Tarima</option><option>Triplay</option>
+          <option>Combinación de materiales según el croquis</option>
+        </select>
+      </label>
+      <label>Preferencias de tamaño (opcional)
+        <input name="medidas" maxlength="160" placeholder="Ej. tabla de 20 × 150 cm">
+      </label>
+      <label>Altura del puntal en metros (opcional)
+        <input name="altura" type="number" min="0.01" step="any">
+      </label>
+      <label>Fecha solicitada (opcional)
+        <input name="fecha" type="date">
+      </label>
+      <label>Duración estimada en días (opcional)
+        <input name="duracion" type="number" min="20" step="1" aria-describedby="minimo-renta">
+      </label>
+      <small id="minimo-renta">Si ya conoces la duración, indica al menos 20 días.</small>
+      <button class="button" type="submit">Continuar en WhatsApp ↗</button>
+    </form>
+    <a id="whatsapp-cimbra" class="button" data-contacto="whatsapp" data-servicio="cimbra" href="https://wa.me/525578673991" rel="noreferrer">Abrir WhatsApp para cotizar ↗</a>
     <p><a data-contacto="como_llegar" data-servicio="cimbra" class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=Maderas+Reforma+10+de+Agosto+de+1860+708+Iztapalapa">Cómo llegar al taller</a></p>
   </section>
 </main>

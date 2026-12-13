@@ -11,6 +11,9 @@ Sitio comercial: página estática en español de México, sin dependencias, sin
 - Preguntas frecuentes, navegación por secciones y diseño adaptable a móviles.
 - Fotografías de stock locales en portada, catálogo y cortes, identificadas como ilustrativas; no representan inventario, personal ni maquinaria propios.
 - Logo original `logo-maderas-reforma.jpg`, entregado por el propietario; se conserva sin alterar.
+- Sección de proceso en la página de cortes: cómo el cliente elige su madera, comparte su proyecto, recibe cortes con escuadradora, consulta fracciones de hoja y puede traer su propio material.
+- Fracciones de hoja: ½, ¼, ⅛, ¹⁄₁₆ y ¹⁄₃₂ según material; no se manejan fracciones de melamina de color.
+- Corte de material externo disponible; costo variable sujeto a cotización.
 
 ## Datos incorporados y fuentes
 
@@ -37,6 +40,7 @@ Referencia de estructura: https://maderasytablerosnortemex.com/renta-de-cimbra/ 
 - `robots.txt` permite rastreo e indica `sitemap.xml`; sitemap con la página canónica.
 - Logo con dimensiones explícitas, CSS local, sin fuentes remotas, librerías ni animaciones pesadas; el mapa embebido carga contenido de Google.
 - Enlaces descriptivos, acceso al contenido por teclado, foco visible, FAQ nativo con `details` y respeto por movimiento reducido.
+- FAQPage con 7 preguntas en la página de inicio, incluyendo clases de pino, fracciones de hoja y corte de material externo.
 
 URL canónica de producción: **https://www.maderasreforma.com.mx/**, confirmada por el propietario y comprobada mediante respuesta HTTP 200. Canonical, Open Graph, JSON-LD, robots y sitemap utilizan este dominio. Mantener un único dominio canónico y configurar las redirecciones en Vercel.
 
@@ -94,3 +98,5 @@ En la versión inicial, el proceso de cimbra prevalecía sobre el texto anterior
 Archivo de verificación: `googled90efbc206648840.html`, copiado literalmente del archivo proporcionado (sin el sufijo de descarga “(1)”). URL esperada: https://www.maderasreforma.com.mx/googled90efbc206648840.html . Mantenerlo después de verificar. El archivo prueba propiedad, no solicita indexación por sí solo: completar “Verificar” en Search Console, enviar https://www.maderasreforma.com.mx/sitemap.xml e inspeccionar la página principal.
 
 El cambio de canonical no configura redirecciones: comprobar dominio preferido y redirecciones en Vercel. Las acciones de ICANN, Google Business Profile y Search Console requieren sus respectivas cuentas; no se declaran completadas desde este repositorio.
+
+La página de cortes incluye una sección de proceso con 5 pasos: elegir tablas, compartir proyecto, cortes con escuadradora, fracciones de hoja y corte de material externo. Se actualizó el título a «Cortes de melamina, MDF y triplay con escuadradora». Las FAQ de inicio ahora incluyen clases de pino, fracciones y corte externo. El catálogo JSON-LD conserva los tres servicios principales.

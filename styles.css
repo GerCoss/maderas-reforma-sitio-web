@@ -37,3 +37,14 @@
 .solicitud small { display: block; }
 .solicitud button { width: 100%; cursor: pointer; }
 #whatsapp-cimbra[hidden] { display: none; }
+
+.process { max-width: 1040px; }
+.process-heading { margin-bottom: 3rem; }
+.process-steps { display: flex; flex-direction: column; gap: 2rem; }
+.process-step { border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.process-step h3 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; font-size: clamp(20px, 2.2vw, 28px); margin: 0 0 0.5rem; }
+.process-step p { max-width: 65ch; color: var(--muted); margin: 0; }
+@media (max-width: 650px) {
+  .process-heading { margin-bottom: 2rem; }
+  .process-step h3 { font-size: clamp(18px, 5vw, 24px); }
+}

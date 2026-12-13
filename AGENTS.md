@@ -22,12 +22,15 @@ La maderería atiende desde 1979. Destaca la atención personal, la madera seca 
 
 - En tablas se maneja únicamente pino. En hojas se vende MDF con melamina, MDF natural, triplay meranti y triplay para cimbra.
 - Los cortes de hojas con escuadradora ayudan a obtener piezas a medida, con precisión milimétrica y acabados limpios. Evita garantizar cero despostillado en cualquier material.
+- En triplay el corte puede ir en cualquier dirección. En tablas de pino, el corte a lo largo no tiene costo adicional; solo el corte transversal se cobra aparte.
+- Según el material, se manejan fracciones de ½, ¼, ⅛, ¹⁄₁₆ y ¹⁄₃₂ de hoja. La disponibilidad depende del material y la existencia; no se manejan fracciones de melamina de color.
+- Se puede cortar material externo (hojas o tablas nuevas que el cliente trae). El costo de corte para material externo varía según el material y está sujeto a cambios; preguntar al cotizar.
 - La renta incluye tabla, tarima y triplay. La tabla de renta se ofrece sin clase, en anchos de 15, 20, 25 y 30 cm y largos de 60 a 250 cm en incrementos de 10 cm. Se aceptan preferencias de tamaño. El croquis es la referencia para medidas, distribución y cantidades. Renta mínima de 20 días y entrega de un día para otro sujeta a disponibilidad, con fecha por confirmar.
 - Desde inicio se accede a `renta-de-cimbra-en-iztapalapa.html#cotizar`. El formulario requiere superficie aproximada, colonia o ubicación y material. Preferencias de tamaño, altura del puntal, fecha y duración son opcionales. Si se indica duración, debe ser entera y de al menos 20 días. WhatsApp abre un borrador editable y el cliente adjunta el croquis y envía el mensaje manualmente. El sitio no guarda los campos. Para esta acción PostHog recibe un solo `contacto_clic` con canal `whatsapp` y servicio `cimbra`, sin valores del formulario.
 
 ## Comunicación local
 
-Escribe en español de México, de tú y con vocabulario de mostrador. Asigna una intención a cada página: «Maderería en Iztapalapa» para inicio, «Renta de cimbra en Iztapalapa» para cimbra y «Cortes de melamina y MDF con escuadradora» para cortes. Describe materiales donde ayuden a elegir. Conserva el título de inicio acordado, «Maderería en Iztapalapa | Maderas Reforma».
+Escribe en español de México, de tú y con vocabulario de mostrador. Asigna una intención a cada página: «Maderería en Iztapalapa» para inicio, «Renta de cimbra en Iztapalapa» para cimbra y «Cortes de melamina, MDF y triplay con escuadradora» para cortes. Describe materiales donde ayuden a elegir. Conserva el título de inicio acordado, «Maderería en Iztapalapa | Maderas Reforma».
 
 Mantén nombre, domicilio, teléfonos y horarios confirmados consistentes en el sitio, el mapa y los datos estructurados. Usa los campos de contacto de Maps para el teléfono y la web. En reseñas, agradece con naturalidad y responde a lo que la persona comentó. Invita a compartir opiniones sinceras mediante el QR, sin condicionar cortes gratis, días de renta u otros beneficios a una reseña. El WiFi para clientes se llama MaderasReforma y está disponible sin contraseña.
 

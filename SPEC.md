@@ -41,6 +41,7 @@ Para la primera medición compara 28 días completos con los 28 anteriores y ano
 1. **Alta.** Comprobar en producción inicio, cortes y cimbra: respuesta 200, canonical propio, enlace desde inicio y entrada en sitemap. Verificar que la presentación pública omita referencias familiares también en metadatos y datos estructurados.
 2. **Media.** Actualizar las secciones históricas del README que aún describen una sola página, imágenes de stock como protagonistas y el mensaje largo de WhatsApp. Mantener las atribuciones de fotos que sigan en uso.
 3. **Baja.** Revisar periódicamente fotos y reseñas destacadas. Anotar fecha y fuente al actualizar cifras.
+4. **Media.** Página de cortes: la sección de proceso con 5 pasos, las FAQs ampliadas (clases de pino, fracciones, corte externo) y el catálogo JSON-LD con 7 preguntas están implementados. Confirmar que el título actualizado «Cortes de melamina, MDF y triplay con escuadradora» es correcto.
 
 ### Google Maps (Google Business Profile)
 

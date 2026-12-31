@@ -70,3 +70,10 @@ Para la primera medición compara 28 días completos con los 28 anteriores y ano
 | `vercel.json` | Configuración explícita de sitio estático |
 
 El repositorio contiene archivos de pruebas visuales (Playwright) que no forman parte del sitio. Se ignoran en Vercel para mantener el deploy ligero. Los tests se ejecutan localmente o en GitHub Actions, no en el pipeline de despliegue.
+
+
+## Dominio de producción y SEO
+
+El dominio canónico es `https://www.maderasreforma.com.mx/`. El alias de producción `maderas-reforma-sitio-web.vercel.app` responde con una redirección permanente 308 hacia la misma ruta en www. La regla de `vercel.json` coincide solo con ese host; las vistas previas conservan su comportamiento. Canonical, sitemap y enlaces internos deben usar www.
+
+Validación: consultar una ruta profunda del alias y revisar el código 308 y el encabezado Location; comprobar también que el destino responde 200. La selección de canonical en Google y la actualización del índice dependen del rastreo. Inspeccionar la URL canónica en Search Console y seguir el informe de páginas después del despliegue.

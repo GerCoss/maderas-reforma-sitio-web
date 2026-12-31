@@ -157,3 +157,10 @@ Archivo de verificación: `googled90efbc206648840.html`, copiado literalmente de
 El cambio de canonical no configura redirecciones: comprobar dominio preferido y redirecciones en Vercel. Las acciones de ICANN, Google Business Profile y Search Console requieren sus respectivas cuentas; no se declaran completadas desde este repositorio.
 
 La página de cortes incluye una sección de proceso con 5 pasos: elegir tablas, compartir proyecto, cortes con escuadradora, fracciones de hoja y corte de material externo. Se actualizó el título a «Cortes de melamina, MDF y triplay con escuadradora». Las FAQ de inicio ahora incluyen clases de pino, fracciones y corte externo. El catálogo JSON-LD conserva los tres servicios principales.
+
+
+## Dominio y redirecciones SEO
+
+La dirección pública preferida es `https://www.maderasreforma.com.mx/`. El dominio sin www redirige a www. `vercel.json` redirige de forma permanente (308) el alias de producción `maderas-reforma-sitio-web.vercel.app` a www conservando ruta y parámetros. Los despliegues de vista previa no se redirigen. Mantener canonical, enlaces internos y sitemap en www.
+
+Tras publicar, comprobar una ruta profunda del alias con `curl -I` y confirmar el destino en www. En Search Console inspeccionar la URL canónica y solicitar indexación; Google puede tardar en actualizar sus resultados. No bloquear el rastreo del alias antes de que Google vea la redirección.

@@ -7,5 +7,18 @@
       "source": "/(.*)",
       "destination": "/$1"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "maderas-reforma-sitio-web\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.maderasreforma.com.mx/:path*",
+      "permanent": true
+    }
   ]
 }
